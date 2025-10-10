@@ -31,22 +31,42 @@ git clone https://github.com/honeyposh/Map.sh-project.git
 
 ### Add a Task
 
+```
 node index.js add "Learn Redis"
+
+```
 
 ### Update a Task
 
+```
 node index.js update 1 "Learn Express.js"
--List all Tasks
+
+```
+
+### List all Tasks
+
+```
 node index.js list
+```
 
-- List all Task by status
+### List all Task by status
+
+```
   node index.js list done
+```
+
+```
   node index.js list in-progress
-- Delete a Task
+```
+
+### Delete a Task
+
+```
   node index.js delete 2
+```
 
-  ## Technologies used
+## Technologies used
 
-  - Node.js
-  - File Sytem (fs) module for reading/writing task
-  - Path module for managing file paths
+- Node.js
+- File Sytem (fs) module for reading/writing task
+- Path module for managing file paths
