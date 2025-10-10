@@ -1,16 +1,16 @@
 # TASK TRACKER (CLI)
 
-This is a simple **Command Line Interface (CLI) Task Tracker**. It allowa you to **add** **update**, **delete**, **start**, **complete** , and **list** tasks directly from your terminal.
+This is a simple **Command Line Interface (CLI) Task Tracker**. It allows you to **add**, **update**, **delete**, **start**, **complete** , and **list** tasks directly from your terminal.
 
 ## Features
 
-- Add a new task
-- Delete an existing task by id
-- Update task description
-- Start a task (mark as in-progress)
-- Complete a task
-- List all tasks
-- view completeted or in-progress tasks
+- Add a new task.
+- Delete an existing task by id.
+- Update task description.
+- Start a task (mark as in-progress).
+- Complete a task.
+- List all tasks.
+- view completeted or in-progress tasks.
 
 ## Prerequisites
 
@@ -25,7 +25,11 @@ git clone https://github.com/honeyposh/Map.sh-project.git
 
 ```
 
-- Open your terminal and navigate into the project directory.
+Open your terminal and navigate into the project directory.
+
+```
+cd Todo-cli
+```
 
 ## Usage
 
