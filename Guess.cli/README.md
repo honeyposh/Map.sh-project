@@ -16,9 +16,10 @@ Three difficulty levels
 2. Open your terminal and navigate into the project directory.
 3. Run the following command:
 
-   npm install
-   node index.js
+- npm install
+- node index.js
 
 Technologies Used
-1 Node.js
-2 Readline module(for terminal input/output)
+
+- Node.js
+- Readline module(for terminal input/output)
